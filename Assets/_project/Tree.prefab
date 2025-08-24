@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8613323671527090774
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7606255815585974738}
+  - component: {fileID: 6195476076225104021}
+  - component: {fileID: 6986609714411901958}
+  m_Layer: 6
+  m_Name: Tree
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7606255815585974738
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!135 &6195476076225104021
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.3
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6986609714411901958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd4bb8a545c244013833e0cd3fa85c6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NewAssembly::Project.Tree
+  resourcePrefab: {fileID: -5364798070104848648, guid: 5dd1cd22f5320495a89173a4c582ff0d, type: 3}
+  durability: 3
+  resourceType: 0
+  visualPrefabs:
+  - {fileID: 919132149155446097, guid: 06cf72185ef6349dca801456713e0047, type: 3}
+  - {fileID: 919132149155446097, guid: 936707de984554f3099213615c1ef77a, type: 3}
+  - {fileID: 919132149155446097, guid: ea689d992ab814e2b9db5f53a6bcf391, type: 3}
+  - {fileID: 919132149155446097, guid: fb6f64752d3d149d5b4b91561ccb3657, type: 3}
+  - {fileID: 919132149155446097, guid: 14146f0db437b4827a35ccf61de0f414, type: 3}
+  - {fileID: 919132149155446097, guid: 317b8e39f26224aae8ed67c985139d3d, type: 3}
+  - {fileID: 919132149155446097, guid: 3553444b01c74476db0ce986bf6a95e2, type: 3}
+  - {fileID: 919132149155446097, guid: 507e03d289e994cfdafad0b7d356f1a1, type: 3}
+  - {fileID: 919132149155446097, guid: 731b029a9d5c745b2878219825509721, type: 3}
+  - {fileID: 919132149155446097, guid: 7baa33a2d033a40cc9d157338e59c315, type: 3}
+  - {fileID: 919132149155446097, guid: 8722c9bacdecd4c21bb1a1e3f81ae689, type: 3}
+  - {fileID: 919132149155446097, guid: abf6d828150c64f60ad2d1b8e59b435d, type: 3}
+  - {fileID: 919132149155446097, guid: da978ec61d5ff4bd89dfdc3854b20770, type: 3}
+  - {fileID: 919132149155446097, guid: df02d4d4850704e069042ed1d287b015, type: 3}
+  - {fileID: 919132149155446097, guid: 2ac60803f00e64d8a928f54b5c374510, type: 3}
+  - {fileID: 919132149155446097, guid: a68165d2e739a47c6a859414d507ff5a, type: 3}
+  - {fileID: 919132149155446097, guid: 525245fa31b0f40d1b4a5d155a54b5e0, type: 3}
+  - {fileID: 919132149155446097, guid: 7cde64503754d484e90b2b9523450c90, type: 3}
+  - {fileID: 919132149155446097, guid: 2155b6232bd254cdfa7daefc7676ce03, type: 3}
+  - {fileID: 919132149155446097, guid: 3f143d5db151b4db4802f04a4c07fbfb, type: 3}
+  - {fileID: 919132149155446097, guid: 6ae4549ebc6e7461eb73a102637415ed, type: 3}
+  - {fileID: 919132149155446097, guid: c226b09bd877b499db6f93f08d7b964c, type: 3}

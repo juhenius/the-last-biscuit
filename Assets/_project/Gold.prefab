@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8613323671527090774
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7606255815585974738}
+  - component: {fileID: 6195476076225104021}
+  - component: {fileID: -4479850627553174975}
+  m_Layer: 6
+  m_Name: Gold
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7606255815585974738
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!135 &6195476076225104021
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.3
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-4479850627553174975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8613323671527090774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc65e8a60ecc74f2a918b6e16406117d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NewAssembly::Project.Gold
+  resourcePrefab: {fileID: 380712213043745729, guid: 02572bc5cce2244b7ab1f8228cb2ec5e, type: 3}
+  durability: 10
+  resourceType: 2
+  visualPrefabs:
+  - {fileID: 4948372238628546185, guid: a0d3d397ae3d74d1b9a3ce2e7c541003, type: 3}
+  - {fileID: 3141976817474974357, guid: 73fba7c77e97742d8baab8a48309807c, type: 3}
+  - {fileID: 8901330532257573158, guid: df421f7c9879e48b59498cb6de282b0f, type: 3}
+  - {fileID: 7546323036162269536, guid: 265c319c4696143878835cf3b93368d8, type: 3}
+  - {fileID: 8991826778958924311, guid: 1f855c7ab5d9f4bd880d53468d8e1086, type: 3}
+  - {fileID: 4798198558440304881, guid: 389fa3c0128fd4f1899b72ad406922ba, type: 3}
+  - {fileID: 6660785238328482842, guid: 99ada97199e8a4dd394de49344ca4602, type: 3}
+  - {fileID: 7290113439176082613, guid: b3ea37beedd1c4bbb802f4837c554643, type: 3}
+  - {fileID: 1743521616176398536, guid: 22561cbcd81ca4ab1989f3ad8f6ad71b, type: 3}
+  - {fileID: 8893148468533462332, guid: dfa96f188f1b8464d9052720f6ef00c5, type: 3}

@@ -1,0 +1,76 @@
+name: publish to Itch.io
+
+on:
+  # push:
+  #   branches:
+  #     - main
+  workflow_dispatch:
+
+jobs:
+  build-webgl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Free Disk Space
+        uses: insightsengineering/disk-space-reclaimer@v1
+
+      - name: Checkout Repository
+        uses: actions/checkout@v5
+
+      - name: Cache Unity Stuff
+        uses: actions/cache@v4
+        with:
+          path: |
+            **/Library
+            **/Obj
+          key: ${{ runner.os }}-unity-${{ hashFiles('**/Packages/manifest.json') }}
+          restore-keys: |
+            ${{ runner.os }}-unity-
+
+      - name: Build Project
+        uses: game-ci/unity-builder@v4
+        with:
+          targetPlatform: WebGL
+          unityVersion: ${{ vars.UNITY_VERSION }}
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+
+      - name: Upload Build
+        uses: actions/upload-artifact@v4
+        with:
+          name: WebGL-Build
+          path: build/WebGL/*
+
+  deploy-itch:
+    needs:
+      - build-webgl
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download WebGL Build
+        uses: actions/download-artifact@v4
+        with:
+          name: WebGL-Build
+          path: build/webgl
+
+      - name: Install Butler
+        run: |
+          curl -L -o butler.zip https://broth.itch.ovh/butler/linux-amd64/LATEST/archive/default
+          unzip butler.zip
+          chmod +x butler
+          ./butler -V
+          sudo mv butler /usr/local/bin/
+
+      - name: Authenticate Butler
+        run: |
+          butler login
+        env:
+          BUTLER_API_KEY: ${{ secrets.ITCH_IO_API_KEY }}
+
+      - name: Deploy to itch.io
+        run: |
+          butler push build/webgl $ITCH_IO_USERNAME/$ITCH_IO_GAME_NAME:html
+        env:
+          BUTLER_API_KEY: ${{ secrets.ITCH_IO_API_KEY }}
+          ITCH_IO_USERNAME: ${{ vars.ITCH_IO_USERNAME }}
+          ITCH_IO_GAME_NAME: ${{ vars.ITCH_IO_GAME_NAME }}
